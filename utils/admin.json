@@ -1,0 +1,11 @@
+{
+"rootjson" : [
+	{
+  	"id": "1234567890",
+ 	 "name": "John Doe",
+  	"email": "johndoe@gemail.com",
+  	"admin": true,
+  	"password": "password"
+	}
+]
+}
